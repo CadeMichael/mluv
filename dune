@@ -1,0 +1,4 @@
+(executable
+ (name mluv)
+ (libraries cohttp-lwt-unix yojson)
+ (preprocess (pps ppx_yojson_conv)))
